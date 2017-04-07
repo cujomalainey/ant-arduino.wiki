@@ -1,6 +1,6 @@
 Welcome to the ant-arduino wiki!
 
-Recommended Wiring (Use at your own risk!) Use a level shifter if using a 5V arduino.
+### Recommended Wiring (Use at your own risk!) Use a level shifter if using a 5V arduino.
 * 1 (VCC) -> 3.3V Rail
 * 2 (GND) -> GND
 * 3 (RXD) -> (TX)
@@ -13,3 +13,5 @@ Recommended Wiring (Use at your own risk!) Use a level shifter if using a 5V ard
 * 19 (BR2) -> GND (controls BAUD rate)
 * 20 (BR3) -> 3.3V Rail (controls BAUD rate)
 
+### Changing the Baud rate
+In order to change the baud rate to the device you must change whether pins 18,19 and 20 are grounded or pulled to  VCC. The given configurations are on thisisant.com under documents.
