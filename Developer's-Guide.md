@@ -1,7 +1,7 @@
 ### How do I know what message to use for feature xyz
 The library is built in almost a mirror image of the ANT network processor protocol, if you know what message you should be using in there, then the object in the library will bear a similar name. Note, not all object currently support their full feature set, for example, extended broadcast messages are not supported. 
 
-### Recommended Wiring For Traditional UART (Use at your own risk!) Use a level shifter if using a 5V arduino.
+### Recommended Wiring For Traditional UART on a ANTBAT2 board (Use at your own risk!) Use a level shifter if using a 5V arduino.
 * 1 (VCC) -> 3.3V Rail
 * 2 (GND) -> GND
 * 3 (RXD) -> (TX)
