@@ -23,7 +23,7 @@ The library is built in almost a mirror image of the ANT network processor proto
 ### Using Pinouts on D52QD2M6IA-A-TRAY
 See [D52 Datatsheet](https://www.thisisant.com/assets/resources/Datasheets/D00001687_D52_Module_Datasheet.v.2.3.pdf) for pinout
 * J101.06 -> RESET
-* J101.01 -> VCC
+* J101.01 -> VCC (3.3V)
 * J101.02,J101.08,J102.20 -> GND
 * J101.09 -> nSUSPEND
 * J101.10 -> SLEEP
